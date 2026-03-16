@@ -1,5 +1,14 @@
 # Hugo configuration file
-title: My Site
+title: SrMacedo.com
+enableEmoji: true
+
+languages:
+  pt-br:
+    languageName: "Portugues"
+    weight: 1
+
+outputs:
+  home: [HTML, RSS]
 
 # import hextra as module
 module:
@@ -18,29 +27,28 @@ markup:
 
 menu:
   main:
-    - name: Docs
-      pageRef: /docs
-      weight: 1
     - name: About
       pageRef: /about
       weight: 2
-    - name: Contact ↗
-      url: "https://github.com/imfing"
-      weight: 3
     - name: Search
       weight: 4
       params:
         type: search
     - name: GitHub
       weight: 5
-      url: "https://github.com/imfing/hextra-starter-template"
+      url: "https://github.com/macedo"
       params:
         icon: github
     - name: Twitter
       weight: 6
-      url: "https://twitter.com/"
+      url: "https://x.com/macedorafaelf"
       params:
         icon: x-twitter
+    - name: LinkedIn
+      weight: 7
+      url: "https://www.linkedin.com/in/macedorafael/"
+      params:
+        icon: linkedin
 
 params:
   navbar:
@@ -49,8 +57,12 @@ params:
 
   footer:
     displayCopyright: false
-    displayPoweredBy: true
+    displayPoweredBy: false
 
   editURL:
-    enable: true
+    enable: false
     base: "https://github.com/imfing/hextra-starter-template/edit/main/content"
+
+author:
+  name: Rafael Macedo
+  email: macedo@87labs.com
